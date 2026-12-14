@@ -5,17 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Letter Rain</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; background: #f7f7f7; font-family: Inter, system-ui, sans-serif; color: #171717; }
+  body { margin: 0; background: #f7f7f7; font-family: "IBM Plex Mono", ui-monospace, monospace; color: #171717; }
 
   /* Any element can host the effect; it fills the element's box */
   .hero {
     height: 100vh;
     min-height: 560px;
-    background-image: radial-gradient(#d9d9d9 1.2px, transparent 1.2px);
-    background-size: 24px 24px;
   }
 
   /* Keep your own content above the falling letters */
@@ -38,19 +36,14 @@
 </style>
 </head>
 <body>
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Letter Rain</h1>
-      <p>Type anything. Letters fall from the clouds and pile up.</p>
-      <a class="btn" href="https://github.com/andersontsan/letter-rain">View on GitHub</a>
-    </div>
-  </section>
+  <section class="hero"></section>
 
   <script type="module">
     import { createLetterRain } from "./letter-rain.js"
 
     createLetterRain(document.querySelector(".hero"), {
-      fontFamily: "Inter, system-ui, sans-serif",
+      fontFamily: `"IBM Plex Mono", ui-monospace, monospace`,
+      fontSize: 13,
       cloudTop: 40,
     })
   </script>
